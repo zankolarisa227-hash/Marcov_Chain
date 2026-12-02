@@ -13,4 +13,3 @@ tqdm>=4.66.0
 lifelines>=0.27
 shap>=0.44
 matplotlib>=3.7
-pip freeze > requirements.txt
