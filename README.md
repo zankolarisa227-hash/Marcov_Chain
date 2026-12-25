@@ -4,6 +4,18 @@
 ---
 # 🔱 Markov Credit Risk Model
 
+<div align="center">
+
+  <img src="credit-cats.png"
+       width="500"
+       alt="Кот-банкир оценивает кредитную заявку кошечки"/>
+
+  <br/>
+
+  <sub><b>Love at first sight. Risk assessment at second glance. 🐾</b></sub>
+
+</div>
+
 **Ковариатно-зависимые цепи Маркова и анализ выживаемости для прогнозирования кредитного риска ипотечного портфеля**
 
 [![Python](https://img.shields.io/badge/Python-3.12-blue?style=flat-square&logo=python)](https://python.org)
