@@ -6,7 +6,7 @@
 
 <div align="center">
 
-  <img src="credit-cats.png"
+  <img src="credit-cats.gif"
        width="500"
 />
 
